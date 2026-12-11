@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HCI at Texas</title>
+    <meta name="description" content="Human-computer interaction faculty across Texas universities." />
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="HCI at Texas, home">
+        <img src="logo.svg" alt="" />
+        <span>HCI at Texas</span>
+      </a>
+      <nav>
+        <a href="#map-section">Map</a>
+        <a href="#people">People</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="overview" id="map-section">
+        <div>
+          <h1>Human-computer interaction research across Texas.</h1>
+          <p>A directory of HCI faculty at Texas universities.</p>
+          <p class="hint"><span class="mouse">Hover over</span><span class="touch">Tap</span> a university on the map to see who is there.</p>
+        </div>
+        <div class="map" id="map"></div>
+      </section>
+
+      <section class="people" id="people">
+        <div class="section-heading">
+          <h2>People</h2>
+          <span id="count"></span>
+        </div>
+        <div id="directory"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>HCI at Texas</span>
+      <span>HCI faculty in Texas who are not listed yet: please get in touch at <a href="mailto:yudait@cs.utexas.edu">yudait@cs.utexas.edu</a>.</span>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
